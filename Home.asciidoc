@@ -1,0 +1,18 @@
+shiny-octo-doodle :: is a shiny doodle made on Github. We will be doodling using HTML 4 and 5, then we will make it shine with CSS and later on even JS.
+
+== HTML
+
+Starting with 4, to make sure we know what it offers, then we shall move to 5. Things we create here will be used as base for entire course.
+
+* Introduction to HTML
+* HTML4 "new" tags
+* Tag categories
+* Exercises for some of "new" HTML4 tags
+* Simple pages
+* Greater pages
+* HTML5 - intro
+* HTML5 tag exercises
+* Simple pages rewrite
+* Greater pages rewrite
+
+Simple and greater pages are necessary to do, if you want to "clear" this stage. I want two branches in your repos: HTML4 and HTML5. For your convenience I suggest tagging whenever a page is done.
