@@ -1,0 +1,73 @@
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+
+[IMPORTANT]
+.Clear condition?
+====
+*all* pages required.
+====
+
+== HTML 4
+Upon covering basics, we'll move to page creation. I want you to have multiple pages with different layouts. Consider this as laying ground-works for later.
+
+[NOTE]
+.Git info:
+====
+*Branch*: html4 | HTML4
+*Tagging*: will make your life easier. Suggested: basics, then for each completed page.
+====
+
+[TIP]
+.Resources:
+====
+. https://www.w3.org/TR/1999/REC-html401-19991224/about.html[HTML 4 spec from W3C]
+. http://www.yourhtmlsource.com/accessibility/html4explained.html["New" tags with short explanation] 
+====
+
+=== Basics
+* Introduction to HTML
+* Doc types
+* HTML4 "new" tags
+* Tag categories
+
+==== Exercises 
+for some of "new" HTML4 tags
+
+. demonstrate differences between all three HTML4 doctypes
+. write a simple Hello World page
+. change the direction of the Hello World to arabic style
+. provide _graceful degradation_ of the page in case of NoScript being turned on
+. use `span` with `title` to mark something up and provide "additional info"
+
+=== Simple pages
+
+. create a table with new elements
+. create a form with new elements 
+. About me: gives short info about someone. Mandatory: 3 paragraphs, name, surname,  picture possible, 
+. Review
+
+. write a review about something, using quotations, acronyms and abbreviations
+. a
+
+=== Greater pages
+
+* Greater pages
+
+== HTML 5
+Introduction will focus on new tags and related exercises, then we'll take simple and greater pages and simplify them with HTML5, one by one.
+
+[NOTE]
+.Git info
+====
+*Branch*: html5 | HTML5
+*Tagging*: will make your life easier. Suggested: intro, then for each completed page.
+====
+
+=== Intro and tag exercises
+
+=== Simple pages rewrite
+
+=== Greater pages rewrite
