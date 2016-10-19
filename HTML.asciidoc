@@ -10,6 +10,8 @@
 *all* pages required.
 ====
 
+WARNING: no CSS! no JS! *only HTML!*
+
 == HTML 4
 Upon covering basics, we'll move to page creation. I want you to have multiple pages with different layouts. Consider this as laying ground-works for later.
 
@@ -36,25 +38,30 @@ Upon covering basics, we'll move to page creation. I want you to have multiple p
 ==== Exercises 
 for some of "new" HTML4 tags
 
-. demonstrate differences between all three HTML4 doctypes
 . write a simple Hello World page
 . change the direction of the Hello World to arabic style
 . provide _graceful degradation_ of the page in case of NoScript being turned on
 . use `span` with `title` to mark something up and provide "additional info"
+. demonstrate differences between two main out of three HTML4 doctypes (skip frame one)
+. create a page with a "good" `header`. Prepare to answer questions why is it good?
+
+NOTE: https://www.w3.org/TR/1999/REC-html401-19991224/charset.html[if you wondered about charset]
 
 === Simple pages
 
-. create a table with new elements
-. create a form with new elements 
-. About me: gives short info about someone. Mandatory: 3 paragraphs, name, surname,  picture possible, 
-. Review
+. Monthly calendar for November using table with "new" elements
+. Login form with "new" elements , login field is a user email address, form should send a proper POST.
+. About me: gives short info about someone. Mandatory: 3 paragraphs, name, surname, tagline. Optional: favourite quote, picture, list of front-end technologies one knows.
+. Review: write a review about latest book you read (are reading). Structure it properly (both text-wise and HTML-wise). Make it attractive using images, quotations, acronyms and abbreviations. Mark some text as deleted or inserted.
 
-. write a review about something, using quotations, acronyms and abbreviations
-. a
+==== Layouts
+TBA
 
 === Greater pages
 
-* Greater pages
+* JavaDoc - it's a https://www.w3.org/TR/1999/REC-html401-19991224/present/frames.html[frame]-using page
+* User registration form - email, phone, country, shipping and billing address, personal data, login and password. Make it full-blown, use everything that HTML4 gives you when it comes to https://www.w3.org/TR/1999/REC-html401-19991224/interact/forms.html[forms].
+* 
 
 == HTML 5
 Introduction will focus on new tags and related exercises, then we'll take simple and greater pages and simplify them with HTML5, one by one.
