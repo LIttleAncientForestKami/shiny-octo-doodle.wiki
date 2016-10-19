@@ -16,3 +16,16 @@ Starting with 4, to make sure we know what it offers, then we shall move to 5. T
 * Greater pages rewrite
 
 Simple and greater pages are necessary to do, if you want to "clear" this stage. I want two branches in your repos: HTML4 and HTML5. For your convenience I suggest tagging whenever a page is done.
+
+== CSS
+
+Once we learn to doodle it's time to make it ugly, shiny, unbearable, pretty. Ratio is up to you.
+
+* CSS basics
+* Browser wars strike again
+* Resets
+* Box model
+* Positioning
+* Different stylings
+* Layouts, revisited
+* CSS3
