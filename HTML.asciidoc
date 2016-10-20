@@ -35,6 +35,17 @@ Upon covering basics, we'll move to page creation. I want you to have multiple p
 * HTML4 "new" tags
 * Tag categories
 
+[IMPORTANT]
+.How the browser knows WHAT it is to display?
+====
+Browser is given content, and _*somehow*_ it knows what that content is. How it knows if it's an image, a text or a binary? Read, and find out, but be aware that most of links here deal with FF. Different browser will be - well - different.
+
+. https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types[MIME types]
+. https://support.mozilla.org/en-US/kb/applications-panel-set-how-firefox-handles-files[How FF handles files]
+. https://bugzilla.mozilla.org/show_bug.cgi?id=57342[Cannot open text/something as text/something, it opens as text/plain]
+. https://addons.mozilla.org/en-US/firefox/addon/open-in-browser/[Add-on for previous problem]
+====
+
 ==== Exercises 
 for some of "new" HTML4 tags
 
@@ -57,6 +68,7 @@ NOTE: https://www.w3.org/TR/1999/REC-html401-19991224/charset.html[if you wonder
 ==== Layouts
 TBA
 
+
 === Greater pages
 
 * JavaDoc - it's a https://www.w3.org/TR/1999/REC-html401-19991224/present/frames.html[frame]-using page
@@ -65,6 +77,8 @@ TBA
 
 == HTML 5
 Introduction will focus on new tags and related exercises, then we'll take simple and greater pages and simplify them with HTML5, one by one.
+
+TIP: Excellent reading material: http://diveintohtml5.info
 
 [NOTE]
 .Git info
@@ -75,6 +89,24 @@ Introduction will focus on new tags and related exercises, then we'll take simpl
 
 === Intro and tag exercises
 
+. Try detecting if a browser supports HTML5 features
+
 === Simple pages rewrite
 
 === Greater pages rewrite
+
+== Good HTML skeleton
+
+Good header, good minimal document, order of items there, how to load scripts... These questions have been asked before and got a number of answers. Peruse them and learn at your own leisure:
+
+. http://stackoverflow.com/questions/1987065/what-are-best-practices-to-order-elements-in-head[Order of elements in the `head` tag]
+. http://stackoverflow.com/questions/4134019/a-good-html-skeleton[Good skeleton]
+
+Please, find in the materials above answers to following questions:
+
+1. What governs a good header?
+2. What are conditional elements?
+3. Why is X-UA element needed in header sometimes?
+4. What are meta tags for?
+5. How can we see the headers of a given page?
+6. 
