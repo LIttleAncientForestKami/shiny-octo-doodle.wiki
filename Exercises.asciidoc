@@ -1,0 +1,74 @@
+:tip-caption: :four_leaf_clover: :gift:
+:important-caption: :anchor: :bookmark:
+:note-caption: :8ball: :wind_chime:  
+:caution-caption: :mushroom: :fire: 
+:warning-caption: :volcano: :boom: 
+
+This page is born to keep track of what needs to be done.
+
+[IMPORTANT]
+.Clear condition?
+====
+---
+*all* pages required.
+
+1. Fork this repo, so I can keep track of you. 
+2. Do HTML 4 exercises
+3. Do HTML 5 exercises
+4. Do CSS exercises
+5. Create layouts
+====
+
+
+== Branch HTML4
+Simple HTML4 exercises, then simple pages, then greater pages.
+
+[NOTE]
+.Git info:
+====
+---
+
+. *Branch*: html4 | HTML4
+. *Tagging*: will make our lifes easier. 
+
+CAUTION: Please use same tags for HTML4 and HTML5.
+
+*REQUIRED* tags: 
+
+. Basics - for *all* simple exercise completed
+. November - for monthly calendar
+. Login - for login form
+. AboutMe - about me page
+. Review - after review task is ready for, well, review
+. SimplePagesDone - after all simple pages are done
+. Frames - for framed page
+. RegistrationForm - user registration form
+. SPA - eponymous
+. GreaterPagesDone - after all greater pages are done
+
+CAUTION: all tags are Uppercased and Camelized, SoEachWordAfterWordBeginsWithUpperCase.
+
+After all my remarks are done and you know I passed your `X` exercise, use tag: `XAfterReview`, where `X` is the previous tag name, so `November` becomes `NovemberAfterReview`.
+====
+
+=== Simple exercises
+
+. write a simple Hello World page
+. Hello World Arabic-style (left to right)
+. provide _graceful degradation_ of the page in case of NoScript being turned on
+. use `span` with `title` to mark something up and provide "additional info" on hover
+. demonstrate differences between two main out of three HTML4 doctypes (skip frame one)
+. create a page with a *_good_ `header`*. Prepare to answer questions why is it good?
+
+=== Simple pages
+
+. Monthly calendar for November using table with "new" elements
+. Login form with "new" elements , login field is a user email address, form should send a proper POST.
+. About me: gives short info about someone. Mandatory: 3 paragraphs, name, surname, tagline. Optional: favourite quote, picture, list of front-end technologies one knows.
+. Review: write a review about latest book you read (are reading). Structure it properly (both text-wise and HTML-wise). Make it attractive using images, quotations, acronyms and abbreviations. Mark some text as deleted or inserted.
+
+=== Greater pages
+
+* A framed page - it's a https://www.w3.org/TR/1999/REC-html401-19991224/present/frames.html[frame]-using page, example of such page on the web would be Oracle JavaDoc
+* User registration form - email, phone, country, shipping and billing address, personal data, login and password. Make it full-blown, use everything that HTML4 gives you when it comes to https://www.w3.org/TR/1999/REC-html401-19991224/interact/forms.html[forms].
+* SPA - please create a HTML4 structure for a new SPA. Use a different content generator than Lorem Ipsum.
