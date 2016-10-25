@@ -15,6 +15,10 @@ CSS :: Cascading Style Sheets, ancillary technology for HTML, to _style_ the mar
 . Measurement units
 . Box model
 . Viewport
+. Media queries
+. Browser vendors
 
 ## Exercises
 
+. Offer basic styling to all simple pages from HTML 4 and 5
+. Offer three noticeably different layouts to all greater pages from HTML 4 and 5
