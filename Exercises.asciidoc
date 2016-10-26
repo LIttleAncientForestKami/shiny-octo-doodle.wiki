@@ -21,7 +21,9 @@ This page is born to keep track of what needs to be done.
 
 
 == Branch HTML4
-Simple HTML4 exercises, then simple pages, then greater pages.
+Upon covering basics, move to page creation. I want you to have multiple pages with different layouts. Consider this as laying ground-works for later.
+
+Order: simple HTML4 exercises, then simple pages, then greater pages.
 
 [NOTE]
 .Git info:
