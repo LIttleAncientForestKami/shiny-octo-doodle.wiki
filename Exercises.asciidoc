@@ -125,3 +125,9 @@ Please write an app for each of the following:
 . Video
 
 TIP: http://diveintohtml5.info/peeks-pokes-and-pointers.html[Handy pointers]
+
+
+== CSS
+
+. Offer basic styling to all simple pages from HTML 4 and 5
+. Offer three noticeably different layouts to all greater pages from HTML 4 and 5
