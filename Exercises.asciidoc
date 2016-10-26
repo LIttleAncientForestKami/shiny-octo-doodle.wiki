@@ -82,3 +82,46 @@ After all my remarks are done and you know I passed your `X` exercise, use tag: 
 * A framed page - it's a https://www.w3.org/TR/1999/REC-html401-19991224/present/frames.html[frame]-using page, example of such page on the web would be Oracle JavaDoc
 * User registration form - email, phone, country, shipping and billing address, personal data, login and password. Make it full-blown, use everything that HTML4 gives you when it comes to https://www.w3.org/TR/1999/REC-html401-19991224/interact/forms.html[forms].
 * SPA - please create a HTML4 structure for a new SPA. Use a different content generator than Lorem Ipsum.
+
+== Branch HTML5
+
+Take all HTML4 pages and simplify them with HTML5 (with sole exception being frame page).
+When all is rewritten, I want to see expanded form (or several forms) showing *all* HTML5 form capabilities. 
+
+Order: as with HTML4. Then create expanded form (or forms).
+
+[NOTE]
+.Git info:
+====
+---
+
+. *Branch*: html4 | HTML4
+. *Tagging*: will make our lifes easier. 
+
+CAUTION: Please use same tags for HTML4 and HTML5. Same names and rules apply here.
+====
+
+[IMPORTANT]
+.Advanced HTML5 is missing?
+====
+---
+True. Except for form support and semantic tags these exercises give you little playground. Don't worry. Once you learn JS, we'll revisit.
+====
+
+
+== Revisited HTML5
+
+Please write an app for each of the following:
+
+. Detecting that each major feature is supported and offering graceful degradation
+. Same, but with `Modernizr`
+. Local storage
+. Geolocation
+. History
+. Microdata
+. Offline app
+. Canvas
+. Audio
+. Video
+
+TIP: http://diveintohtml5.info/peeks-pokes-and-pointers.html[Handy pointers]
