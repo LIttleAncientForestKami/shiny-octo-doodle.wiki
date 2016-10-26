@@ -4,12 +4,29 @@
 :caution-caption: :fire:
 :warning-caption: :warning:
 
+== About
+
+Every website uses at least HTML, most use CSS (as inline or embedded at least) and majority uses at least some JS for richer content, dynamic HTML or advanced operations - from one JS script to large multi-library/framework and platform.
+
+Let's pick this trio of technologies then and study them first.
+
 NOTE: all exercises are on https://github.com/LIttleAncientForestKami/shiny-octo-doodle/wiki/Exercises[their own dedicated page]
 
-== HTML4
+== HTML
+
+HTML :: HyperText Markup Language. Created by sir Tim Berners-Lee with several inspirations, including lesser known book Garden of Forking Paths. Initially for scientist, to easily follow citations and sources of papers.
+
+HyperText :: more than text, text enriched with multimedia content and able to encompass other texts within. Nesting is done through *relations*.
+
+Relation :: link between two things, people, documents, files... Concept that was built into web, though never took off as intended. You can find it in CSS (`link rel`).
+
+We will cover HTML4 and 5, along with several good practices and layouts.
+
+=== HTML4
 
 Topics to know / understand:
 
+* What is HTML
 * How is HTML4 different from others
 * How to migrate from HTML4 
 * Doc types in HTML4
@@ -26,8 +43,7 @@ Topics to know / understand:
 . http://www.yourhtmlsource.com/accessibility/html4explained.html["New" tags with short explanation] 
 ====
 
-
-== Good HTML skeleton
+=== Good HTML skeleton
 
 * HTML template for new page
 * MIME types
@@ -76,21 +92,8 @@ Please, find in the materials above answers to following questions:
 . How can I support internationalization in HTML?
 ====
 
-== Pure HTML layouts
-* Table and table layout
-* Frames and their problems
-* Text-only or text-mainly pages
 
-=== Layouts for styling
-
-* Components
-* Mixed-content page
-* DIV-based layout
-* 
-
-SPA :: *Single Page Application*, web-page that comprises of many pages collapsed into one. Usually it has a menu that allows to jump to different pages (scrolls down).
-
-== HTML 5
+=== HTML 5
 Introducing new tags and capabilities, adding audio, video, graphics, slew of semantic tags and LOTS of form goodies, HTML5 revamps HTML greatly and makes most layouting work much easier and fun.
 
 TIP: Excellent (*and obligatory*) reading material: http://diveintohtml5.info
@@ -112,3 +115,29 @@ Common HTML5 questions are similar (or identical) to previous ones:
 . HTML4.01 was like XHTML1. Which XHTML is equivalent to HTML5?
 . Which browsers support which HTML5 feature?
 ====
+
+NOTE: Advanced features of HTML5 (everything else than semantic tags and form goodies) are best covered after some JS is known, so we'll cover them later.
+
+== CSS
+
+CSS :: Cascading Style Sheets, ancillary technology for HTML, to _style_ the markup and change it's appearance, based on rules.
+
+While initially you would use markup for both semantic and presentation, this was messy and hard to reason (why is this tag here, for it's semantic or due to presentation reasons?) about, so folks decided to split: *HTML* for structure, *CSS* for look&feel.
+
+=== Concepts
+
+. Selectors
+. Rules
+. Default rules
+. Specificity
+. Container
+. Inheritance
+. Dimensions
+. Block or inline
+. Float (and clear)
+. Hiding elements
+. Measurement units
+. Box model
+. Viewport - later
+. Media queries - later
+. Browser vendors - later
