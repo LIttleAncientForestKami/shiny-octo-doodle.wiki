@@ -17,7 +17,15 @@ This page is born to keep track of what needs to be done.
 3. Do HTML 5 exercises
 4. Do CSS exercises
 5. Create layouts
+
+WARNING: dummy text or lorem ipsum are frowned upon. Use content generators.
 ====
+
+Content Generator :: is able to rapidly generate large blocks of text. Most common (and to some - *way too common*) is Lorem Ipsum.
+
+Lorem Ipsum :: opening words of a famous poem by Horatio, which is too frequently used as content generator.
+
+TIP: http://ux.stackexchange.com/questions/73528/is-it-bad-practice-to-use-lorem-ipsum-example-text-in-a-text-preferences-scree[Is Ipsum a bad practice, why, where it's from, what alternatives are there]
 
 
 == Branch HTML4
