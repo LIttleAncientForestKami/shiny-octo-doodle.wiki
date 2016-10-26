@@ -4,30 +4,42 @@
 :caution-caption: :fire:
 :warning-caption: :warning:
 
-WARNING: no CSS! no JS! *only HTML!*
+NOTE: all exercises are on https://github.com/LIttleAncientForestKami/shiny-octo-doodle/wiki/Exercises[their own dedicated page]
 
-== HTML 4
-Upon covering basics, we'll move to page creation. I want you to have multiple pages with different layouts. Consider this as laying ground-works for later.
+== HTML4
+
+Topics to know / understand:
+
+* How is HTML4 different from others
+* How to migrate from HTML4 
+* Doc types in HTML4
+* HTML4 "new" tags
+* Tag categories or on element types
+* Working with text
+* Working with forms
+* Working with frames and problems there
 
 [TIP]
-.Resources:
+.Reading:
 ====
 . https://www.w3.org/TR/1999/REC-html401-19991224/about.html[HTML 4 spec from W3C]
 . http://www.yourhtmlsource.com/accessibility/html4explained.html["New" tags with short explanation] 
 ====
 
-=== Basics
-* Introduction to HTML
-* Doc types
-* HTML4 "new" tags
-* Tag categories or on element types
-* Table and table layout
+
+== Good HTML skeleton
+
+* HTML template for new page
 * MIME types
 * Good header
 * Meta information about page
-* Working with text
-* Working with forms
-* Working with frames and problems there
+* What will happen if you do it wrong
+
+Good header, good minimal document, order of items there, how to load scripts... These questions have been asked before and got a number of answers. Peruse them and learn at your own leisure:
+
+. http://stackoverflow.com/questions/1987065/what-are-best-practices-to-order-elements-in-head[Order of elements in the `head` tag]
+. https://www.w3.org/TR/1999/REC-html401-19991224/charset.html[Charset]
+. http://stackoverflow.com/questions/4134019/a-good-html-skeleton[Good skeleton]
 
 [IMPORTANT]
 .*How the browser knows WHAT it is to display?* Aka, MIME types.
@@ -41,59 +53,62 @@ Browser is given content, and _*somehow*_ it knows what that content is. How it 
 . https://addons.mozilla.org/en-US/firefox/addon/open-in-browser/[Add-on for previous problem]
 ====
 
-==== Exercises 
-for some of "new" HTML4 tags
-
-. write a simple Hello World page
-. change the direction of the Hello World to arabic style
-. provide _graceful degradation_ of the page in case of NoScript being turned on
-. use `span` with `title` to mark something up and provide "additional info"
-. demonstrate differences between two main out of three HTML4 doctypes (skip frame one)
-. create a page with a "good" `header`. Prepare to answer questions why is it good?
-
-NOTE: https://www.w3.org/TR/1999/REC-html401-19991224/charset.html[if you wondered about charset]
-
-=== Simple pages
-
-. Monthly calendar for November using table with "new" elements
-. Login form with "new" elements , login field is a user email address, form should send a proper POST.
-. About me: gives short info about someone. Mandatory: 3 paragraphs, name, surname, tagline. Optional: favourite quote, picture, list of front-end technologies one knows.
-. Review: write a review about latest book you read (are reading). Structure it properly (both text-wise and HTML-wise). Make it attractive using images, quotations, acronyms and abbreviations. Mark some text as deleted or inserted.
-
-
-SPA :: a *S*ingle *P*age *A*pplication, web-page that comprises of many pages collapsed into one. Usually it has a menu that allows to jump to different pages (scrolls down).
-
-Content Generator :: is able to rapidly generate large blocks of text. Most common (and to some - *way too common*) is Lorem Ipsum.
-
-Lorem Ipsum :: opening words of a famous poem by Horatio, which is too frequently used as content generator.
-
-TIP: http://ux.stackexchange.com/questions/73528/is-it-bad-practice-to-use-lorem-ipsum-example-text-in-a-text-preferences-scree[Is Ipsum a bad practice, why, where it's from, what alternatives are there]
-
-== HTML 5
-Introduction will focus on new tags and related exercises, then we'll take simple and greater pages and simplify them with HTML5, one by one.
-
-TIP: Excellent reading material: http://diveintohtml5.info
-
-=== Intro and tag exercises
-
-. Try detecting if a browser supports HTML5 features
-
-=== Simple pages rewrite
-
-=== Greater pages rewrite
-
-== Good HTML skeleton
-
-Good header, good minimal document, order of items there, how to load scripts... These questions have been asked before and got a number of answers. Peruse them and learn at your own leisure:
-
-. http://stackoverflow.com/questions/1987065/what-are-best-practices-to-order-elements-in-head[Order of elements in the `head` tag]
-. http://stackoverflow.com/questions/4134019/a-good-html-skeleton[Good skeleton]
-
+[NOTE]
+.Questions
+====
+---
 Please, find in the materials above answers to following questions:
 
-1. What governs a good header?
-2. What are conditional elements?
-3. Why is X-UA element needed in header sometimes?
-4. What are meta tags for?
-5. How can we see the headers of a given page?
-6. 
+. What governs a good header?
+. What are conditional elements?
+. Why is X-UA element needed in header sometimes?
+. What are meta tags for?
+. How can we see the headers of a given page?
+. What happens if you just create a html file with `Hello` inside and send it to browser?
+. What happens if your markup is malformed?
+. How can you verify markup correctness?
+. What is a minimum document that will be rendered as HTML?
+. If I change the extension to something else, what will browser render?
+. How can I set character encoding?
+. If I set character encoding, is it enough?
+. Is character encoding case sensitive or not?
+. How can I set language?
+. How can I support internationalization in HTML?
+====
+
+== Pure HTML layouts
+* Table and table layout
+* Frames and their problems
+* Text-only or text-mainly pages
+
+=== Layouts for styling
+
+* Components
+* Mixed-content page
+* DIV-based layout
+* 
+
+SPA :: *Single Page Application*, web-page that comprises of many pages collapsed into one. Usually it has a menu that allows to jump to different pages (scrolls down).
+
+== HTML 5
+Introducing new tags and capabilities, adding audio, video, graphics, slew of semantic tags and LOTS of form goodies, HTML5 revamps HTML greatly and makes most layouting work much easier and fun.
+
+TIP: Excellent (*and obligatory*) reading material: http://diveintohtml5.info
+
+[NOTE]
+.Questions
+====
+---
+Common HTML5 questions are similar (or identical) to previous ones:
+
+. Any changes to minimum HTML document? Or a good header? Or doctype?
+. What new things HTML5 brings?
+. What is _insert HTML5 feature or tag here_? How it works? Where would you (not) use it?
+. I have an HTML4 document, can I migrate? How? Caveats?
+. HTML5 or native apps, which to choose? _Not covered yet, but there's dedicated page, slowly filled out_
+. What happens if you just create a html file with `Hello` inside and send it to browser?
+. What happens if your markup or doctype is malformed?
+. How can you verify HTML5 markup correctness?
+. HTML4.01 was like XHTML1. Which XHTML is equivalent to HTML5?
+. Which browsers support which HTML5 feature?
+====
