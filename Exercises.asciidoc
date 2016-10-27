@@ -16,7 +16,7 @@ This page is born to keep track of what needs to be done.
 2. Do HTML 4 exercises
 3. Do HTML 5 exercises
 4. Do CSS exercises
-5. Create layouts
+5. Create layouts greater pages from HTML 4 and 5
 
 WARNING: dummy text or lorem ipsum are frowned upon. Use content generators.
 ====
@@ -109,7 +109,29 @@ True. Except for form support and semantic tags these exercises give you little 
 ====
 
 
+== CSS
+
+TIP: http://learnlayout.com/toc.html - thank me through Thank You badge for this :-), esp. the Russian version ;-D
+
+[WARNING]
+.Git commit or I won't review!
+====
+---
+No need for new branch. Do it in HTML4 and HTML5 branches. However! I can't review CSS automatically (creativity and the like) but if you go crazy I'll never be able to review this! So, every new change must happen in new commit!! New rule for XYZ - new commit. Be warned, I'll tell you to reset and redo!
+====
+
+Employ `inline-block` and other `display` values, `float`s, `position`s (various), elements sizing, resets, typography and animations!
+
+. Be ready to come up with three good-enough resets on your own. Without Internet. :-)
+. Use https://necolas.github.io/normalize.css/[normalize.css] instead of reset. 
+. Offer basic styling to all simple pages from HTML 4 and 5
+. Offer three noticeably different layouts to About me and Review pages
+. Offer three noticeably different layouts to all greater pages from HTML 4 and 5
+
+
 == Revisited HTML5
+
+TIP: Now you can use https://html5boilerplate.com/ :-)
 
 Please write an app for each of the following:
 
@@ -125,9 +147,3 @@ Please write an app for each of the following:
 . Video
 
 TIP: http://diveintohtml5.info/peeks-pokes-and-pointers.html[Handy pointers]
-
-
-== CSS
-
-. Offer basic styling to all simple pages from HTML 4 and 5
-. Offer three noticeably different layouts to all greater pages from HTML 4 and 5
