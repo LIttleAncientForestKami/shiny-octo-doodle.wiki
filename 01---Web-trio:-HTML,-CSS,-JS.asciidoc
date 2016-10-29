@@ -153,6 +153,15 @@ While initially you would use markup for both semantic and presentation, this wa
 . Positioning
 . Depth, or stacking elements
 
+=== Styling your text
+
+. Typography - what is it
+. Origin, or on machine-typing
+. What's your medium
+. Serif or sans
+. Font families
+. Font stack
+
 === Modern websites:
 On Monday
 
