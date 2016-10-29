@@ -133,6 +133,23 @@ While initially you would use markup for both semantic and presentation, this wa
 . Properties (initial, inherited...)
 . Specificity
 
+[CAUTION]
+.Questions:
+====
+
+. What is a selector? Property? Value? Can you give examples?
+. Name three types of selectors?
+. How is class selector different from id?
+. Can I use class and ID selector together?
+. What is selector specificity?
+. If I have `tr`, `table tr`, `#myTr` and `.myTr` all selecting some `tr` markup, with same property being set, what will happen?
+. What's the order of applying CSS rules?
+. What's the difference between `table tr` and `table > tr`, if any?
+. http://stackoverflow.com/questions/1496096/is-there-a-limit-to-the-length-of-html-attributes/1496165#1496165[How many classes may I have?]
+. If I have 100 classes, will specificity rise?
+. What's the difference (https://css-tricks.com/multiple-class-id-selectors/[if any]) between `#some.other` and `#some .other`?
+====
+
 === Cascading:
 
 . Container
@@ -141,6 +158,19 @@ While initially you would use markup for both semantic and presentation, this wa
 . Browser wars strike again
 . Browser vendors and their prefixes
 . Resets
+
+[CAUTION]
+.Questions:
+====
+
+. What is a container?
+. Why _cascading_ style sheets?
+. If I specify `style` on element, in `head` tag and via `link` to `.css` file, how will my markup look like?
+. If I don't specify any rule will my markup look the same everywhere?
+. What are vendors prefixes?
+. Why we have vendors prefixes if we have W3c?
+. If I have `animation` as standard CSS, do I need to use vendor prefix for it? Elaborate why.
+====
 
 === Where to put that thing:
 
@@ -153,6 +183,18 @@ While initially you would use markup for both semantic and presentation, this wa
 . Positioning
 . Depth, or stacking elements
 
+TIP: http://book.mixu.net/css/[Most important book on CSS you may read]. **It explains why there are 5 different box models, that `display` may be overwritten by formatting context, set by siblings, etc.**
+
+
+[CAUTION]
+.Questions:
+====
+
+. What is a box model?
+. Do we have one box model? Why?
+. Tell me about `box-sizing`.
+
+====
 === Styling your text
 
 . Typography - what is it
@@ -163,12 +205,13 @@ While initially you would use markup for both semantic and presentation, this wa
 . Font stack
 
 === Modern websites:
-On Monday
+Later on...
 
 . CSS3
 . MF, RWD
 . Viewport
 . Media queries
+. SPAs: http://singlepageappbook.com/single-page.html
 
 
 == Design and Layouts
