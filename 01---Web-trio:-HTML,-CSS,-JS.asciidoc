@@ -203,6 +203,16 @@ NOTE: http://user.ceng.metu.edu.tr/~tcan/se542_f1314/Schedule/se542_week2.pdf[70
 . Flex
 . adjustable, for MF and RWD
 
+[NOTE]
+.Reading materials
+====
+---
+Links worked on 28th October:
+. http://www.ironspider.ca/webdesign102/tables4layout2.htm[HTML table layout]
+. http://htmldog.com/guides/css/intermediate/layout/[Talks `position` and `float`]
+. http://www.htmlgoodies.com/tutorials/forms/article.php/3888746/HTML-Forms-From-Basics-to-Style-Layouts.htm[Form styling example]
+. https://www.codementor.io/css/tutorial/4-different-layout-techniques-create-single-page[4 ways to have same site]
+
 === Rules
 
 . Golden ratio
