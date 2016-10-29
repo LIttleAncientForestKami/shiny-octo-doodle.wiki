@@ -1,0 +1,25 @@
+:tip-caption: :four_leaf_clover: :gift:
+:important-caption: :anchor: :bookmark:
+:note-caption: :8ball: :wind_chime:  
+:caution-caption: :mushroom: :fire: 
+:warning-caption: :volcano: :boom: 
+
+== About
+
+Every website uses at least HTML, most use CSS (as inline or embedded at least). And if that's it, purist and dreamers are happy. However majority of the web uses at least some JS for richer content, dynamic HTML or advanced operations - from one JS script to large multi-library/framework and platform.
+
+Let’s study JS then.
+
+JS, JavaScript :: programming language for non-programmers, created by **Brendan Eich** for Netscape during first browser war. Meant to be VERY forgiving... so we feel it's forgiveness even now.
+
+____
+.Unknown wise man:
+   If it can be coded in JS, it will be coded in JS.
+____
+
+== Content
+TBA
+
+. to JS with conversions, WATs, types, good and bad parts
+. Node and NPM
+. jQuery
