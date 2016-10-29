@@ -51,6 +51,7 @@ Links worked on 28th October:
 . http://htmldog.com/guides/css/intermediate/layout/[Talks `position` and `float`]
 . http://www.htmlgoodies.com/tutorials/forms/article.php/3888746/HTML-Forms-From-Basics-to-Style-Layouts.htm[Form styling example]
 . https://www.codementor.io/css/tutorial/4-different-layout-techniques-create-single-page[4 ways to have same site]
+====
 
 === Rules
 
