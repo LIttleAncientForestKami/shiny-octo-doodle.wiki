@@ -72,3 +72,12 @@ TIP: https://designschool.canva.com/blog/design-rules/[20 rules] - overall encom
 . https://cios233.community.uaf.edu/design-theory-lectures/layout_lecture/[Golden section, rule of third, grid layouts]
 . https://designschool.canva.com/blog/typography-mistakes/[fonts and typography in detail] - 20 rules
 ====
+
+=== Modern websites:
+Later on...
+
+. CSS3
+. MF, RWD
+. Viewport
+. Media queries
+. SPAs: http://singlepageappbook.com/single-page.html
