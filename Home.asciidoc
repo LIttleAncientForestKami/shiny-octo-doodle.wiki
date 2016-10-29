@@ -6,8 +6,4 @@ shiny-octo-doodle :: is a shiny doodle made on Github. We will be doodling using
 
 Exercises :: take you to page with all exercises you need to finish to graduate.
 
-For reading, here's the order:
-
-. Web trio
-
-Simple and greater pages are necessary to do, if you want to "clear" this stage. I want two branches in your repos: HTML4 and HTML5. For your convenience I suggest tagging whenever a page is done.
+For reading, the order is as numbers go. So, **Web trio** is first.
