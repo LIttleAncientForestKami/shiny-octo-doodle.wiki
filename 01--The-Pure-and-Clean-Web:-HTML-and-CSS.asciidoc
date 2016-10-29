@@ -5,10 +5,13 @@
 :warning-caption: :warning:
 
 == About
+Folks will tell you often, to use pure markup, pure HTML, or pure CSS, so in other words - avoid JavaScript. Since the language is TIMTOWTDI (read: Tim Towdy), broken, dangerous etc. 
 
-Every website uses at least HTML, most use CSS (as inline or embedded at least) and majority uses at least some JS for richer content, dynamic HTML or advanced operations - from one JS script to large multi-library/framework and platform.
+TIMTOWTDI :: Perl's motto, There Is More Than One Way To Do It, illustrates that you can do even most simple thing in many ways. In fact, some say, too many (that's why Python goes with something quite opposite). 
 
-Let's pick this trio of technologies then and study them first.
+JS is a powerful language, but you hardly can find common guidelines and Perl's approach is prevalent here as well. So, for simplicity, we'll start without it. Leaving the scares aside, there is indeed a lot you can do with just HTML and CSS (or mainly CSS, as Dave Shea's ZEN Garden presents). And it leaves out a lot of complexity. So, let's have it. The clean :four_leaf_clover: and pure :droplet: way of true World Wide Web :globe_with_meridians: - ™. ;-P
+
+CSS Zen Garden :: website by Dave Shea and many glorious others, where CSS power is shown. Each version of the website has same markup, but looks WILDLY different: http://www.csszengarden.com/
 
 NOTE: all exercises are on https://github.com/LIttleAncientForestKami/shiny-octo-doodle/wiki/Exercises[their own dedicated page]
 
@@ -203,76 +206,3 @@ TIP: http://book.mixu.net/css/[Most important book on CSS you may read]. **It ex
 . Serif or sans
 . Font families
 . Font stack
-
-=== Modern websites:
-Later on...
-
-. CSS3
-. MF, RWD
-. Viewport
-. Media queries
-. SPAs: http://singlepageappbook.com/single-page.html
-
-
-== Design and Layouts
-
-What is it, how can you do it, what matters, some rules and guidelines.
-
-=== Design principles
-
-By Dan Norman:
-
-. **Visibility** - what do I see
-. **Affordance** - what am I encouraged to do
-. **Mapping** - what can I map to, what analogies I can make
-. **Feedback** - what happens when I _activate_ or _use_ it
-. **Constraints** - what I'm told NOT to do
-
-IMPORTANT: http://architectingusability.com/2012/06/28/donald-normans-design-principles-for-usability/[Original blog post]
-TIP: http://www.slideshare.net/gelvan/design-principles[Short preso with mostly examples]
-NOTE: http://user.ceng.metu.edu.tr/~tcan/se542_f1314/Schedule/se542_week2.pdf[70-slides long preso]
-
-=== Kinds of layouts
-
-. Pure HTML ones:
-.. Table
-.. DIV-based
-.. HTLM5 semantic tags again
-. CSS-ones
-.. none
-.. `float`ing
-.. `inline-block`
-. Grid
-. Flex
-. adjustable, for MF and RWD
-
-[NOTE]
-.Reading materials
-====
----
-Links worked on 28th October:
-. http://www.ironspider.ca/webdesign102/tables4layout2.htm[HTML table layout]
-. http://htmldog.com/guides/css/intermediate/layout/[Talks `position` and `float`]
-. http://www.htmlgoodies.com/tutorials/forms/article.php/3888746/HTML-Forms-From-Basics-to-Style-Layouts.htm[Form styling example]
-. https://www.codementor.io/css/tutorial/4-different-layout-techniques-create-single-page[4 ways to have same site]
-
-=== Rules
-
-. Golden ratio
-. Rule of third
-. Clutter is noise is ignored
-. Negative space
-. Typography again
-
-[NOTE]
-.Reading material
-====
----
-Links tested on 28th October:
-
-TIP: https://designschool.canva.com/blog/design-rules/[20 rules] - overall encompassing article!
-
-. http://www.writedesignonline.com/resources/design/rules/layout.html[Layout rules]
-. https://cios233.community.uaf.edu/design-theory-lectures/layout_lecture/[Golden section, rule of third, grid layouts]
-. https://designschool.canva.com/blog/typography-mistakes/[fonts and typography in detail] - 20 rules
-====
