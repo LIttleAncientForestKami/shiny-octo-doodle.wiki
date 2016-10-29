@@ -128,7 +128,6 @@ Employ `inline-block` and other `display` values, `float`s, `position`s (various
 . Offer three noticeably different layouts to About me and Review pages
 . Offer three noticeably different layouts to all greater pages from HTML 4 and 5
 
-
 == Revisited HTML5
 
 TIP: Now you can use https://html5boilerplate.com/ :-)
@@ -145,5 +144,7 @@ Please write an app for each of the following:
 . Canvas
 . Audio
 . Video
+. Analyze 
+https://www.smashingmagazine.com/2009/08/designing-a-html-5-layout-from-scratch/[this article], find three small mistakes and larger problems and improve them
 
 TIP: http://diveintohtml5.info/peeks-pokes-and-pointers.html[Handy pointers]
