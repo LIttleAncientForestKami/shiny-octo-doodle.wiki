@@ -1,31 +1,13 @@
 shiny-octo-doodle :: is a shiny doodle made on Github. We will be doodling using HTML 4 and 5, then we will make it shine with CSS and later on even JS.
 
-== HTML
+== What do I do now?
 
-Starting with 4, to make sure we know what it offers, then we shall move to 5. Things we create here will be used as base for entire course.
+**Reading or exercises.**
 
-* Introduction to HTML
-* HTML4 "new" tags
-* Tag categories
-* Exercises for some of "new" HTML4 tags
-* Simple pages
-* Greater pages
-* HTML5 - intro
-* HTML5 tag exercises
-* Simple pages rewrite
-* Greater pages rewrite
+Exercises :: take you to page with all exercises you need to finish to graduate.
+
+For reading, here's the order:
+
+. Web trio
 
 Simple and greater pages are necessary to do, if you want to "clear" this stage. I want two branches in your repos: HTML4 and HTML5. For your convenience I suggest tagging whenever a page is done.
-
-== CSS
-
-Once we learn to doodle it's time to make it ugly, shiny, unbearable, pretty. Ratio is up to you.
-
-* CSS basics
-* Browser wars strike again
-* Resets
-* Box model
-* Positioning
-* Different stylings
-* Layouts, revisited
-* CSS3
