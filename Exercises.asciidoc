@@ -150,3 +150,5 @@ Please write an app for each of the following:
 https://www.smashingmagazine.com/2009/08/designing-a-html-5-layout-from-scratch/[this article], find three small mistakes and larger problems and improve them
 
 TIP: http://diveintohtml5.info/peeks-pokes-and-pointers.html[Handy pointers]
+
+TIP: http://www.teaching-materials.org/exercises/[More exercises from CSS, HTML *and JS*]
