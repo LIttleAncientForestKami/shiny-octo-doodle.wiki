@@ -113,6 +113,8 @@ True. Except for form support and semantic tags these exercises give you little 
 
 TIP: http://learnlayout.com/toc.html - thank me through Thank You badge for this :-), esp. the Russian version ;-D
 
+If you're after recommended books, read http://stackoverflow.com/questions/5320971/where-can-i-find-remedial-exercises-for-css-layouts[this SO thread through]
+
 [WARNING]
 .Git commit or I won't review!
 ====
