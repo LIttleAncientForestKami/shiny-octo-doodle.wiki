@@ -23,3 +23,14 @@ TBA
 . to JS with conversions, WATs, types, good and bad parts
 . Node and NPM
 . jQuery
+
+
+== Reading
+
+https://snipcart.com/blog/learn-vanilla-javascript-before-using-js-frameworks[Obligatory read - no frameworks till you get it with vanilla JS]
+https://snugug.com/musings/you-probably-shouldnt-use-javascript-framework/[You probably should NOT use framework]
+
+=== Books
+
+. http://bdcampbell.net/javascript/book/javascript_the_good_parts.pdf[JavaScript - the Good Parts]
+. https://github.com/getify/You-Dont-Know-JS - an excellent series of book published on GitHub
