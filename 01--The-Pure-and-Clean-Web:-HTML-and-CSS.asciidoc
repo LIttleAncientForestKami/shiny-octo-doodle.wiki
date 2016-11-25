@@ -136,6 +136,13 @@ While initially you would use markup for both semantic and presentation, this wa
 . Properties (initial, inherited...)
 . Specificity
 
+=== Specificity reading
+
+. https://developer.mozilla.org/en-US/docs/Web/CSS/Specificity[Mozilla DN on it]
+. https://www.smashingmagazine.com/2009/08/taming-advanced-css-selectors/[Smashing Magazine]
+. https://www.w3.org/TR/selectors/#specificity[CSS Spec from W3C]
+
+
 [CAUTION]
 .Questions:
 ====
