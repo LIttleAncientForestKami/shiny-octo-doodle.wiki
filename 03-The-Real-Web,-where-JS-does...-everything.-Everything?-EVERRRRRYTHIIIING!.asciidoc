@@ -11,19 +11,10 @@ Every website uses at least HTML, most use CSS (as inline or embedded at least).
 Let’s study JS then.
 
 JS, JavaScript :: programming language for non-programmers, created by **Brendan Eich** for Netscape during first browser war. Meant to be VERY forgiving... so we feel it's forgiveness even now.
-
 ____
 .Unknown wise man:
    If it can be coded in JS, it will be coded in JS.
 ____
-
-== Content
-TBA
-
-. to JS with conversions, WATs, types, good and bad parts
-. Node and NPM
-. jQuery
-
 
 == Reading
 
@@ -34,3 +25,28 @@ https://snugug.com/musings/you-probably-shouldnt-use-javascript-framework/[You p
 
 . http://bdcampbell.net/javascript/book/javascript_the_good_parts.pdf[JavaScript - the Good Parts]
 . https://github.com/getify/You-Dont-Know-JS - an excellent series of book published on GitHub
+
+== Introduction
+
+https://www.destroyallsoftware.com/talks/wat[The (in?)famous WAT talk]
+
+. What's the deal with JS conversions?
+. JS types, perceived ones and ones from `typeof`
+. Name good and bad parts of JS
+. What is prototypal inheritance?
+. What influenced JS? 
+. Which languages JS took from?
+. What is _defensive semicolon_ about?
+
+
+=== Functional JS
+
+TBA
+
+=== Node and NPM
+
+TBA
+
+=== jQuery
+
+TBA
