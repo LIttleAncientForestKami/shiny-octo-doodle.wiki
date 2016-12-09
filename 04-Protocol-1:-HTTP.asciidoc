@@ -64,11 +64,11 @@ Whatever can be requested by using HTTP protocol is identified and reached via a
 URI:: Uniform Resource Identifier
 URL:: Uniform Resource Locator
 
-image::http1-url-structure.png[URL structure, thanks to Pavan Podilla @ tutsplus.com]
+image::img/http1-url-structure.png[URL structure, thanks to Pavan Podilla @ tutsplus.com]
 
 CAUTION: URLs are often used synonymously with URIs, though there's a difference!
 
-image::URI_Venn_Diagram.png[Wikipedia on URLs, URIs and URNs]
+image::img/URI_Venn_Diagram.png[Wikipedia on URLs, URIs and URNs]
 ====
 
 === Methods
@@ -168,7 +168,7 @@ WARNING: Client error codes, 4xx
 | 418 | I'm a teapot | as it says 
 |===
 
-image::Google418.png[Google implemented 418 response code: http://www.google.pl/teapot]
+image::img/Google418.png[Google implemented 418 response code: http://www.google.pl/teapot]
 
 IMPORTANT: Server error codes, 5xx
 [cols="10,20,70"]
@@ -189,7 +189,7 @@ IMPORTANT: Server error codes, 5xx
 
 Not every code is done by every server! 
 
-image::ApacheHTTP1_1Codes.png[Apache Ref Card, revision 1.6 for server version 1.3.6 - May 1999]
+image::img/ApacheHTTP1_1Codes.png[Apache Ref Card, revision 1.6 for server version 1.3.6 - May 1999]
 
 This is also incomplete list:
 http://httpstatus.es/
