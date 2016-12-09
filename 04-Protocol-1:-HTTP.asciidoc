@@ -28,7 +28,9 @@
 ====
 
 TIP: allows to fork reading paths by linking documents.
+
 CAUTION: allows the improvement of its request and response (via gateway, proxy, or a tunnel)
+
 NOTE: https://en.wikipedia.org/wiki/Hypertext - take a look at history
 
 .during interview at CERN
