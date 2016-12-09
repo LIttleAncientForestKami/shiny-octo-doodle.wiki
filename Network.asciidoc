@@ -1,3 +1,9 @@
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+
 With a nod to all the kind people who collaborated on it.
 
 ## How browsers work - high level overview
@@ -8,7 +14,7 @@ https://www.youtube.com/watch?v=8GWkjxutTME - 4,5 minutes. More browser focused,
 
 IMPORTANT: https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/ - excellent and in-depth piece
 
-## Standards compatibility of your browser
+## Standards compatibility of your browser :8ball: 
 
 . http://acid3.acidtests.org/ - should be 100/100, my FF50 gets 99/100
 . http://acid3.acidtests.org/reference.html - the reference how it should render things
@@ -16,7 +22,7 @@ IMPORTANT: https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/ - 
 
 TIP: what happens when in the *Internet* section also has information about browser inner workings.
 
-## Internet
+## Internet :globe_with_meridians: 
 
 http://docs.webplatform.org/wiki/concepts/Internet_and_Web/How_does_the_Internet_Work
 
