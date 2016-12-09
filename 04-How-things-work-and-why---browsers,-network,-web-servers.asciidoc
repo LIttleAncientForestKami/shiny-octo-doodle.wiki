@@ -27,3 +27,7 @@ TIP: what happens when in the *Internet* section also has information about brow
 http://docs.webplatform.org/wiki/concepts/Internet_and_Web/How_does_the_Internet_Work
 
 IMPORTANT: https://github.com/alex/what-happens-when - takes apart a question **what happens when you type `google.com` in your browser address bar**. **VERY** in-depth.
+
+## Web-servers
+
+http://madlep.com/How-your-web-server-works-/[Web-servers working models] - from Apache to Yaws
