@@ -1,0 +1,41 @@
+== Perceived latency
+
+When it comes to performance, there are important things and there is **perceived latency**.
+
+Perceived latency :: what users **think** affects performance and causes delays, what they see, while often having NOTHING to do with actual performance, is what really matters and makes them say your code works fast or slow.
+
+1. http://stackoverflow.com/a/111729[Highest-voted StackOverflow answer to performance "how to" question] is highest-voted mainly due to it covering _perceived latency_
+2. https://developers.google.com/speed/articles/usability-latency[Google article explaining _perceived latency_] - explains how you can make your website simple, assure your users when they're waiting and have good UI messages.
+
+== Tools
+
+. https://jsperf.com/
+. https://github.com/bestiejs/benchmark.js - JSPerf is based upon this
+. http://closure-compiler.appspot.com/
+. https://developer.mozilla.org/pl/docs/Tools/Performance
+. https://developers.google.com/web/tools/chrome-devtools/rendering-tools/
+. https://github.com/broofa/jslitmus - for NPM
+. 
+
+== APIs
+
+. https://developers.google.com/web/tools/chrome-devtools/console/console-reference#time
+. https://developers.google.com/web/tools/chrome-devtools/console/console-reference#profile
+. https://developer.mozilla.org/pl/docs/Web/API/Performance/now
+
+
+== Reading
+
+. http://www.browserwork.com/slides/high-performance-javascript.html
+. http://desalasworks.com/article/javascript-performance-techniques/
+. https://developers.google.com/speed/
+. https://developers.google.com/speed/docs/insights/about - see every page under *Best Practices*
+. 
+. http://www.w3schools.com/js/js_performance.asp
+
+[NOTE]
+----
+**Switch statement compilation**:
+1. https://en.wikipedia.org/wiki/Switch_statement#Compilation[Wikipedia]
+2. http://archive.oreilly.com/pub/a/server-administration/excerpts/even-faster-websites/writing-efficient-javascript.html#the_switch_statement[Older OReilly article about efficient JS, the part about `switch` statement]
+----
