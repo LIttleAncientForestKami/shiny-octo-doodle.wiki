@@ -195,3 +195,31 @@ This is also incomplete list:
 http://httpstatus.es/
 https://www.addedbytes.com/articles/for-beginners/http-status-codes/
 
+=== Let's play ourselves with requests and responses
+
+image::img/http1-req-res-details.png[Code Tutsplus image showing req + resp]
+
+Try viewing them. Choose for example http://datascienceretreat.com/ and try viewing the HTTP between your browser and the page's server.
+
+== HTTP "inadequacies", or on Web evolution
+
+Can you name any?
+
+Why would you say these are inadequacies?
+
+Do you know any mechanism for overcoming them?
+
+=== Summary, Q&A, more... and break. :-)
+
+Write down points you learned.
+
+Questions?
+
+[TIP]
+.More on HTTP?
+====
+http://code.tutsplus.com/tutorials/http-the-protocol-every-web-developer-must-know-part-1--net-31177
+http://www.slashroot.in/httphypertext-transfer-protocol-request-and-response
+http://www.rexswain.com/httpview.html
+http://web-sniffer.net/
+====
