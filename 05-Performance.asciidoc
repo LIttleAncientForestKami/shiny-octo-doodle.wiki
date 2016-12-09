@@ -1,3 +1,9 @@
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+
 == Perceived latency
 
 When it comes to performance, there are important things and there is **perceived latency**.
@@ -9,13 +15,18 @@ Perceived latency :: what users **think** affects performance and causes delays,
 
 == Tools
 
-. https://jsperf.com/
-. https://github.com/bestiejs/benchmark.js - JSPerf is based upon this
-. http://closure-compiler.appspot.com/
-. https://developer.mozilla.org/pl/docs/Tools/Performance
-. https://developers.google.com/web/tools/chrome-devtools/rendering-tools/
-. https://github.com/broofa/jslitmus - for NPM
-. 
+. JS Perf
+.. https://jsperf.com/[JS Perf website]
+.. https://github.com/bestiejs/benchmark.js[Benchmark JS] - JSPerf is based upon this
+. http://jsben.ch/#/index[JSBen.ch]
+. http://closure-compiler.appspot.com/[Closure compiler]
+. Front-end dev tools:
+.. https://getfirebug.com/javascript[FireBug - for years a king of all front-end tools]
+.. https://developer.mozilla.org/pl/docs/Tools/Performance
+.. https://developers.google.com/web/tools/chrome-devtools/rendering-tools/
+. https://github.com/broofa/jslitmus[JSLitmus] for NPM
+. https://code.google.com/archive/p/jslitmus/[JSLitmus] original
+. https://duzun.me/playground/js_speed{JS Speed] - simple and fast tool
 
 == APIs
 
@@ -26,16 +37,16 @@ Perceived latency :: what users **think** affects performance and causes delays,
 
 == Reading
 
-. http://www.browserwork.com/slides/high-performance-javascript.html
-. http://desalasworks.com/article/javascript-performance-techniques/
-. https://developers.google.com/speed/
-. https://developers.google.com/speed/docs/insights/about - see every page under *Best Practices*
-. 
+. http://www.browserwork.com/slides/high-performance-javascript.html[High performance JS]
+. http://desalasworks.com/article/javascript-performance-techniques/[25 performance techniques in JS]
+. https://developers.google.com/speed/[Google pages about JS speed]
+. https://developers.google.com/speed/docs/insights/about[every page under *Best Practices*]
+. https://www.alfajango.com/blog/the-difference-between-jquerys-bind-live-and-delegate/[JQuery `bind`, `live` and `delegate`]
 . http://www.w3schools.com/js/js_performance.asp
 
 [NOTE]
-----
+====
 **Switch statement compilation**:
 1. https://en.wikipedia.org/wiki/Switch_statement#Compilation[Wikipedia]
 2. http://archive.oreilly.com/pub/a/server-administration/excerpts/even-faster-websites/writing-efficient-javascript.html#the_switch_statement[Older OReilly article about efficient JS, the part about `switch` statement]
-----
+====
