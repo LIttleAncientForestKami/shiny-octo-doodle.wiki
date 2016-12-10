@@ -153,6 +153,21 @@ TIP: http://diveintohtml5.info/peeks-pokes-and-pointers.html[Handy pointers]
 
 TIP: http://www.teaching-materials.org/exercises/[More exercises from CSS, HTML *and JS*]
 
+== JS components building
+
+Write a few components in all the DHTML frameworks (Moo, jQuery, Prototype etc.):
+
+1) A table with sorting, filtering, headers, odd and even rows marking
+2) A double linked list component, where you have target and source list and you may transfer fields between them
+3) An accordion menu (for navigation or frames)
+
+== Modularize an application
+
+Using Pure JS, Require.js and Node.js, create few simple apps that are encapsulated and usable from elsewhere.
+
+== Testing
+
+Test-drive a simple game with various frameworks.
 
 == JavaScript larger task
 
