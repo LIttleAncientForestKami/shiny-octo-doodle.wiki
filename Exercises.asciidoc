@@ -172,3 +172,11 @@ Extra features:
 6) Sinking a ship makes area next to it unusable (it becomes marked, 2mast ship can't move there, no ship can be there, etc.).
 
 **Finally - rework the game using one JS framework. Keep the tests working! (Why did you chose this particular framework?**
+
+== REST and AJAX
+
+Using existing REST API, display it's result creating two different pages (characters and ships), where only parts are reloaded.
+
+== JS in the front and in the back
+
+Using Node.js and jQuery, write a simple server-side JS program, which reads questions from JSON files and feeds them to nicely styled and animated cards in the front-end. In other words: trivia game! Of course, about front-end development.
