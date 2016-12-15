@@ -30,23 +30,61 @@ https://snugug.com/musings/you-probably-shouldnt-use-javascript-framework/[You p
 
 https://www.destroyallsoftware.com/talks/wat[The (in?)famous WAT talk]
 
+. What is JS?
+. Why _inherently broken_?
+. What influenced JS? 
+. Which languages JS took from?
 . What's the deal with JS conversions?
+. Name few solutions that are to help with JS or try to work around it?
+. JS eras?
 . JS types, perceived ones and ones from `typeof`
 . Name good and bad parts of JS
 . What is prototypal inheritance?
-. What influenced JS? 
-. Which languages JS took from?
-. What is _defensive semicolon_ about?
+. Is it the only inheritance we have in JS?
+. DOM, BOM, JS, ES?
 
+=== JS Eras
+
+. DHTML - JS as a stop-gap, small addition, little piece of logic, like visitor counter or a clock.
+. DOM manipulation - era of frameworks like Prototype, jQuery, Dojo, Ext or MooTools, YUI components...
+. Widgets, UI, animations - when JS was frequently needed for wow-factor (even when it shouldn't)
+. MVC - all web must be in MVC, let's use one of frameworks that help, like Angular, BackBone, Ember...
+. Server-side JS - same language everywhere (Node.js)
 
 === Functional JS
 
 TBA
 
+=== Best practices
+
+. What is short-circuiting?
+. Type coercion in JS?
+. Examples where it might be useful?
+. Looking for a var in a scope?
+. Scopes?
+. EcmaScript 5, 6 and 7 - what they brought in?
+. How to modularize JS code?
+. Can you encapsulate JS code, and if yes, how?
+
 === Node and NPM
 
 TBA
 
-=== jQuery
 
-TBA
+=== Libraries and Frameworks
+
+TIP: http://vanilla-js.com/[Best framework of them all]
+
+. How can you modularize your code and why should you care?
+. What is _defensive semicolon_ about?
+. Underscore library?
+. Prototype library?
+. Dojo library?
+. jQuery library?
+. MooTools library?
+. When to use which library?
+. When you should NOT use libraries?
+. Name few testing libraries?
+. How can you test DOM 
+
+http://underscorejs.org/ - lots of helper functions, hard-coded dependency for BackBone, works as standalone
