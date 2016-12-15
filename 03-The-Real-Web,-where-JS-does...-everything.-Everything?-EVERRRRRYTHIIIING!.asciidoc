@@ -24,7 +24,8 @@ https://snugug.com/musings/you-probably-shouldnt-use-javascript-framework/[You p
 === Books
 
 . http://bdcampbell.net/javascript/book/javascript_the_good_parts.pdf[JavaScript - the Good Parts]
-. https://github.com/getify/You-Dont-Know-JS - an excellent series of book published on GitHub
+. http://exploringjs.com/ - a __very nice, in-depth__ and clearly written series of books published by Dr. Axel Rauschmayer. Include ES5, 6 and 7, with Node and Babel.
+. https://github.com/getify/You-Dont-Know-JS - an excellent series of book published on GitHub, from the grounds up, though not always up to date (ES5)
 
 == Introduction
 
@@ -68,8 +69,36 @@ TBA
 
 === Node and NPM
 
-TBA
+. Modules
+.. https://nodejs.org/api/modules.html
+.. https://docs.npmjs.com/getting-started/creating-node-modules 
+.. https://quickleft.com/blog/creating-and-publishing-a-node-js-module/
+.. https://howtonode.org/creating-custom-modules 
 
+http://stackoverflow.com/questions/300855/javascript-unit-test-tools-for-tdd[TDD in JS]
+
+=== Testing with Jasmine
+
+. https://jasmine.github.io/2.0/introduction.html[Jasmine 2.0 intro docs] - live documentation, _VERY nifty_!
+. parametrized tests 
+.. http://blog.piotrturski.net/2015/04/jasmine-parameterized-tests.html[by hand by Piotr Turski]
+.. https://github.com/kannokanno/jasmine-parameterize[with a plugin by KannoKanno]
+. spying
+.. http://tobyho.com/2011/12/15/jasmine-spy-cheatsheet/[Jasmine spying cheat sheet]
+.. http://www.htmlgoodies.com/html5/javascript/spy-on-javascript-methods-using-the-jasmine-testing-framework.html#fbid=t2hTHZU3bd1[Article about Jasmine spies]
+. https://github.com/mhevery/jasmine-node[Jasmine and Node] by Misko Hevery, there's also official integration
+
+=== Testing in Angular
+
+. Tools:
+.. Karma, Jasmine, Protractor
+.. http://karma-runner.github.io/1.0/intro/faq.html
+.. http://www.protractortest.org/#/
+. Q&A
+.. http://stackoverflow.com/questions/21732379/should-i-be-using-protractor-or-karma-for-my-end-to-end-testing
+.. http://stackoverflow.com/questions/28234077/angularjs-testing-protractor-karma-jasmine-in-a-yeoman-app
+. Articles
+.. http://mherman.org/blog/2015/04/09/testing-angularjs-with-protractor-and-karma-part-1/
 
 === Libraries and Frameworks
 
