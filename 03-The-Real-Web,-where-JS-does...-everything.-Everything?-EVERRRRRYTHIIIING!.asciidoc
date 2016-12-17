@@ -69,11 +69,12 @@ TBA
 
 === EcmaScript 5, 6 and 7
 
-TIP: ordered in terms of usefulness and clarity
+TIP: remember about books linked earlier! They cover this section in-depth! Links here are ordered in terms of usefulness and clarity.
+
 . http://kangax.github.io/compat-table/es6/[Truly cool compatibility table telling which features are available where and with what caveats - hats off to Kangax for it!]
 . EcmaScript 5
 .. http://www.slideshare.net/kangax/say-hello-to-ecmascript-5/2-What_is_ECMAScript_Originated_as[Kangax on ES5] - tells about JS built-in tampering, strict mode, reserved keywords being fine as properties and property descriptors and others. Great to realize what ES5 offers and to understand it better.
-.. http://www.slideshare.net/ferrantes/ecmascript-5-10575898[Dawid Wielgiński in details about important features, easy to grasp and follow]
+.. http://www.slideshare.net/ferrantes/ecmascript-5-10575898[Dawid Wielgosik in details about important features, easy to grasp and follow]
 . ES6 or ES2015
 .. http://es6-features.org/
 .. https://www.keithcirkel.co.uk/metaprogramming-in-es6-symbols/[Metaprogramming in JS6, first article of the cycle that explains reflection really well]
