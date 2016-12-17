@@ -67,6 +67,19 @@ TBA
 . How to modularize JS code?
 . Can you encapsulate JS code, and if yes, how?
 
+=== EcmaScript 5, 6 and 7
+
+TIP: ordered in terms of usefulness and clarity
+. http://kangax.github.io/compat-table/es6/[Truly cool compatibility table telling which features are available where and with what caveats - hats off to Kangax for it!]
+. EcmaScript 5
+.. http://www.slideshare.net/kangax/say-hello-to-ecmascript-5/2-What_is_ECMAScript_Originated_as[Kangax on ES5] - tells about JS built-in tampering, strict mode, reserved keywords being fine as properties and property descriptors and others. Great to realize what ES5 offers and to understand it better.
+.. http://www.slideshare.net/ferrantes/ecmascript-5-10575898[Dawid Wielgiński in details about important features, easy to grasp and follow]
+. ES6 or ES2015
+.. http://es6-features.org/
+.. https://www.keithcirkel.co.uk/metaprogramming-in-es6-symbols/[Metaprogramming in JS6, first article of the cycle that explains reflection really well]
+.. http://www.slideshare.net/mkumar327/ecmascript-6-53522648[Very detailed presentation, 117 slides, documents changes in details, both on ES5 and ES6 side, by Manoj Kumar]
+.. http://www.slideshare.net/RickBeerendonk/javascript-innovaties-ecmascript-6-7[So so preso but has links to demo code]
+
 === Node and NPM
 
 . Modules
