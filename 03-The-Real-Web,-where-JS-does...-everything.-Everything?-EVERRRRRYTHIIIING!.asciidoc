@@ -54,7 +54,7 @@ https://www.destroyallsoftware.com/talks/wat[The (in?)famous WAT talk]
 
 === Functional JS
 
-TBA
+IMPORTANT: Mandatory cycle of articles by Mr. Sinclair: http://jrsinclair.com/articles/2016/gentle-introduction-to-functional-javascript-intro/
 
 === Best practices
 
@@ -150,3 +150,35 @@ TIP: http://vanilla-js.com/[Best framework of them all]
 . How can you test DOM 
 
 http://underscorejs.org/ - lots of helper functions, hard-coded dependency for BackBone, works as standalone
+
+
+== Materials we also used to be ordered here:
+
+http://www.htmlgoodies.com/beyond/javascript/making-promises-with-jquery-deferred.html[Promises with jQuery Deferred], after 1.5.
+
+PAJAX, PromJAX, etc.
+https://www.npmjs.com/package/promjax
+
+https://davidwalsh.name/write-javascript-promises[Promises in JS]
+https://davidwalsh.name/promises[Promises]
+How these two differ?
+
+https://gist.github.com/learncodeacademy/777349747d8382bfb722[Basic PubSub in JS]
+
+
+http://stackoverflow.com/questions/13512949/why-would-one-use-the-publish-subscribe-pattern-in-js-jquery[Why PubSub and on AJAX]
+
+http://www.adequatelygood.com/JavaScript-Module-Pattern-In-Depth.html
+
+http://stackoverflow.com/questions/16659326/simple-javascript-inheritance-using-extend-and-module-pattern
+
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_Generators[MDN on Iterators and Generators]
+
+https://developer.mozilla.org/pl/docs/Web/JavaScript/Reference/Global_Objects/Generator[Generator docs on MDN]
+
+https://davidwalsh.name/es6-generators
+
+http://www.slideshare.net/RameshNair6/es6-generators
+
+http://www.slideshare.net/wookieb/callbacks-promises-generators-asynchronous-javascript
