@@ -81,6 +81,25 @@ TIP: remember about books linked earlier! They cover this section in-depth! Link
 .. http://www.slideshare.net/mkumar327/ecmascript-6-53522648[Very detailed presentation, 117 slides, documents changes in details, both on ES5 and ES6 side, by Manoj Kumar]
 .. http://www.slideshare.net/RickBeerendonk/javascript-innovaties-ecmascript-6-7[So so preso but has links to demo code]
 
+=== Avoiding refreshes
+
+AJAX, reverse AJAX, polling, forever iframe, long polling - that is , so-called comet programming.
+
+. Longer reading:
+.. https://en.wikipedia.org/wiki/Comet_(programming)#Ajax_with_long_polling
+.. http://www.webreference.com/programming/javascript/rg28/index.html
+.. https://www.infoq.com/news/2008/12/websockets-vs-comet-ajax
+.. http://www.ibm.com/developerworks/library/wa-reverseajax1/
+. Presentations:
+.. http://www.slideshare.net/amix3k/comet-with-nodejs-and-v8
+.. http://www.slideshare.net/alinone/gids-alessandro-alinone - first 10 slides nicely show times in browsers to fetch data with various techniques
+.. TIP: http://www.slideshare.net/bsbodden/ssp-oscon - best and most detailed
+.. http://www.slideshare.net/PeterREgli/comet-websockets-html5 - a bit hardware-oriented, nice touch
+. Presentations with focus on past and future:
+.. http://www.slideshare.net/Codemotion/comet-websocket-web-applications
+.. http://www.slideshare.net/alinone/from-push-technology-to-the-realtime-web
+
+
 === Node and NPM
 
 . Modules
