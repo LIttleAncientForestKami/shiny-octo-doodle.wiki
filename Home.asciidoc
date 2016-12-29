@@ -6,4 +6,4 @@ shiny-octo-doodle :: is a shiny doodle made on Github. We will be doodling using
 
 Exercises :: take you to page with all exercises you need to finish to graduate.
 
-For reading, the order is as numbers go. So, **Web trio** is first.
+For reading, the order is as numbers go. So, **Pure and Clean Web** is first.
