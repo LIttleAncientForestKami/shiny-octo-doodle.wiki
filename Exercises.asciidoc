@@ -195,3 +195,5 @@ Using existing REST API, display it's result creating two different pages (chara
 == JS in the front and in the back
 
 Using Node.js and jQuery, write a simple server-side JS program, which reads questions from JSON files and feeds them to nicely styled and animated cards in the front-end. In other words: trivia game! Of course, about front-end development.
+
+TIP: http://davidshariff.com/blog/preparing-for-a-front-end-web-development-interview-in-2017/
