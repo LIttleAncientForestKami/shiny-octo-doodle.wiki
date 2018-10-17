@@ -121,6 +121,8 @@ Common HTML5 questions are similar (or identical) to previous ones:
 
 NOTE: Advanced features of HTML5 (everything else than semantic tags and form goodies) are best covered after some JS is known, so we'll cover them later.
 
+CAUTION: Favicon topic: https://mobiforge.com/design-development/adding-favicons-in-a-multi-browser-multi-platform-world
+
 == CSS
 
 Once we learned to doodle, it's time to make it ugly, shiny, unbearable, pretty. Ratio is up to you.
